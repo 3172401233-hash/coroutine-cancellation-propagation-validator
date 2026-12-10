@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coroutine-cancellation-propagation-validator"
+version = "0.1.0"
+description = "Generation-fenced cancellation propagation with crash-safe recovery, tenant isolation and bounded memory"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
